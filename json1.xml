@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE botiga SYSTEM "json1.dtd">
+<botiga>
+    <productes>
+        <producte id="P001">
+            <nom>Portàtil Gaming</nom>
+            <descripcio>Portàtil d'alt rendiment.</descripcio>
+            <preu>1299.99</preu>
+            <categoria>Informàtica</categoria>
+            <disponibilitat estat="en_estoc"/>
+            <imatge>
+                <url>./pcgamer.jpg</url>
+            </imatge>
+        </producte>
+
+        <producte id="P002">
+            <nom>Auriculars Bluetooth</nom>
+            <descripcio>Sense fils amb cancel·lació de soroll.</descripcio>
+            <preu>149.90</preu>
+            <categoria>Accessoris</categoria>
+            <disponibilitat estat="esgotat"/>
+            <imatge>
+                <url>./auricularbluet</url>
+            </imatge>
+        </producte>
+    </productes>
+</botiga>

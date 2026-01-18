@@ -1,0 +1,66 @@
+{
+  "pokemons": [
+    {
+      "id": 1,
+      "nom": "Bulbasaur",
+      "tipus": ["Planta", "Verí"],
+      "pes": "6.9 kg",
+      "altura": "0.7 m",
+      "estadístiques": {
+        "velocitat": 45,
+        "fortalesa": 49,
+        "precisió": 100,
+        "resistència": 49
+      },
+      "moviments": [
+        {
+          "nom": "Llatigazo",
+          "descripció": "Colpeja l'objectiu amb fuets de lianes.",
+          "potència": 45,
+          "contacte": true
+        }
+      ],
+      "imatge": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png",
+      "evolucions": [
+        {
+          "id_evolucio": 2,
+          "nivell_necessari": 16
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nom": "Charmander",
+      "tipus": ["Foc"],
+      "pes": "8.5 kg",
+      "altura": "0.6 m",
+      "estadístiques": {
+        "velocitat": 65,
+        "fortalesa": 52,
+        "precisió": 100,
+        "resistència": 43
+      },
+      "moviments": [
+        {
+          "nom": "Ascuas",
+          "descripció": "Un atac de foc que pot cremar l'objectiu.",
+          "potència": 40,
+          "contacte": false
+        },
+        {
+          "nom": "Arañazo",
+          "descripció": "Ataca l'objectiu amb urpes esmolades.",
+          "potència": 40,
+          "contacte": true
+        }
+      ],
+      "imatge": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png",
+      "evolucions": [
+        {
+          "id_evolucio": 5,
+          "nivell_necessari": 16
+        }
+      ]
+    }
+  ]
+}

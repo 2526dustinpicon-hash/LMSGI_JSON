@@ -1,0 +1,16 @@
+<!ELEMENT botiga (productes)>
+<!ELEMENT productes (producte+)>
+<!ELEMENT producte (nom, descripcio, preu, categoria, disponibilitat, imatge)>
+<!ATTLIST producte
+    id CDATA #REQUIRED
+>
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT descripcio (#PCDATA)>
+<!ELEMENT preu (#PCDATA)>
+<!ELEMENT categoria (#PCDATA)>
+<!ELEMENT disponibilitat EMPTY>
+<!ATTLIST disponibilitat
+    estat (esgotat | en_estoc) #REQUIRED
+>
+<!ELEMENT imatge (url)>
+<!ELEMENT url (#PCDATA)>
